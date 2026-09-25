@@ -1,6 +1,6 @@
 # Hi, I'm Peyton Courtney 👋
 
-I'm a graduate student pursuing a **Master of Science in Information and Analytics**, with a specialization in **Bioinformatics**.
+I'm a graduate student pursuing a **Master of Science in Informatics and Analytics**, with a specialization in **Bioinformatics**.
 
 My background combines biology, mathematics education, statistics, and programming. I am especially interested in using data analytics and computational methods to answer biological and healthcare-related questions.
 
